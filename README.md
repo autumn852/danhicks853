@@ -1,4 +1,4 @@
-# Dan Hicks
+# Autumn Hicks
 
 I build the production plumbing that lets LLMs operate real systems. Retrieval, agent
 tool-calling, evals, and the identity layer that keeps an agent from acting as a god-mode
@@ -21,4 +21,4 @@ an agent increasing authority without giving it all of it at once.
 Most of my work is proprietary and lives behind an employer, so this profile is thinner
 than my resume. Happy to talk through any of it.
 
-📧 danhicks852@gmail.com
+📧 Autumnbird852@gmail.com
